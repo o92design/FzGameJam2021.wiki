@@ -9,8 +9,8 @@ The goal of the game is to take over territories in the warehouse that will give
 <a href="https://drive.google.com/uc?export=view&id=1kv1IcYFS9Zm0EvhJabeSprwiwvrwm-Zn"><img src="https://drive.google.com/uc?export=view&id=1kv1IcYFS9Zm0EvhJabeSprwiwvrwm-Zn" style="width: 128px; max-width: 50%; height: auto" title="Click to enlarge picture" />
 
 ## Story
-You've got your new vodoo graphics card from [inet](inet.se) but to your horrific surprise 😲 no [pingvinstång](https://service-trender.se/wp-content/uploads/2016/09/Pingvinsta%CC%88nger.jpg) was included in the packaging.
-As a digging reporter for the [fz.se magazine](fz.se) you take it upon yourself to investigate why inet has stopped including pingvinstänger
+You've got your new vodoo graphics card from [inet](https://www.inet.se/) but to your horrific surprise 😲 no [pingvinstång](https://service-trender.se/wp-content/uploads/2016/09/Pingvinsta%CC%88nger.jpg) was included in the packaging.
+As a digging reporter for the [fz.se magazine](https://www.fz.se/) you take it upon yourself to investigate why inet has stopped including pingvinstänger
 in their deliveries. Your journey takes you to the mysterious Warehouse 25 and it's now upon you to restore inet to its former glory!
 
 ## Inspirations
